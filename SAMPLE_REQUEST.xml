@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DEBMAS06>
+    <IDOC BEGIN="1">
+        <EDI_DC40 SEGMENT="1">
+            <MESTYP>DEBMAS</MESTYP>
+            <IDOCTYP>DEBMAS06</IDOCTYP>
+            <SNDPOR>PORT_CPI</SNDPOR>
+            <SNDPRT>LS</SNDPRT>
+            <SNDPRN>XI_EDI</SNDPRN>
+            <DOCNUM>1100000000000007</DOCNUM>
+            <RCVPRN>EC5CLNT400</RCVPRN>
+            <RCVPRT>LS</RCVPRT>
+        </EDI_DC40>
+        <E1KNA1M SEGMENT="1">
+            <MSGFN>009</MSGFN>
+            <NAME1>SJP Test 003</NAME1>
+            <ORT01>BUENOS AIRES</ORT01>
+            <PSTLZ>C1043AAX</PSTLZ>
+            <LAND1>AR</LAND1>
+            <SPRAS>S</SPRAS>
+            <ORT02>RECOLETA</ORT02>
+        </E1KNA1M>
+    </IDOC>
+</DEBMAS06>
