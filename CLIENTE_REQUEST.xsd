@@ -1,0 +1,40 @@
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="DEBMAS06" type="DEBMAS06Type"/>
+  <xs:complexType name="EDI_DC40Type">
+    <xs:sequence>
+      <xs:element type="xs:string" name="MESTYP"/>
+      <xs:element type="xs:string" name="IDOCTYP"/>
+      <xs:element type="xs:string" name="SNDPOR"/>
+      <xs:element type="xs:string" name="SNDPRT"/>
+      <xs:element type="xs:string" name="SNDPRN"/>
+      <xs:element type="xs:long" name="DOCNUM"/>
+      <xs:element type="xs:string" name="RCVPRN"/>
+      <xs:element type="xs:string" name="RCVPRT"/>
+    </xs:sequence>
+    <xs:attribute type="xs:byte" name="SEGMENT"/>
+  </xs:complexType>
+  <xs:complexType name="E1KNA1MType">
+    <xs:sequence>
+      <xs:element type="xs:byte" name="MSGFN"/>
+      <xs:element type="xs:string" name="NAME1"/>
+      <xs:element type="xs:string" name="ORT01"/>
+      <xs:element type="xs:string" name="PSTLZ"/>
+      <xs:element type="xs:string" name="LAND1"/>
+      <xs:element type="xs:string" name="SPRAS"/>
+      <xs:element type="xs:string" name="ORT02"/>
+    </xs:sequence>
+    <xs:attribute type="xs:byte" name="SEGMENT"/>
+  </xs:complexType>
+  <xs:complexType name="IDOCType">
+    <xs:sequence>
+      <xs:element type="EDI_DC40Type" name="EDI_DC40"/>
+      <xs:element type="E1KNA1MType" name="E1KNA1M"/>
+    </xs:sequence>
+    <xs:attribute type="xs:byte" name="BEGIN"/>
+  </xs:complexType>
+  <xs:complexType name="DEBMAS06Type">
+    <xs:sequence>
+      <xs:element type="IDOCType" name="IDOC"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>
