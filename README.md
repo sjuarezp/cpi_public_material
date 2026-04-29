@@ -16,3 +16,8 @@ A continuación se detalla el propósito de cada archivo en este directorio, cat
 
 *   **[`id_cliente_request.xsd`](./id_cliente_request.xsd)**: Un esquema XML (XSD) muy simple que define el elemento `id-cliente`. Utilizado como esquema fuente para enviar la petición de un identificador de cliente en un flujo de integración.
 *   **[`z_ws_get_bp_data.wsdl`](./z_ws_get_bp_data.wsdl)**: Definición del servicio web SOAP (WSDL) `Z_WS_GET_BP_DATA`. Este documento describe el contrato del servicio para consultar o interactuar con los datos de Business Partners (clientes) expuesto desde el sistema SAP backend, necesario para configurar los adaptadores SOAP correspondientes en CPI.
+
+### Clase 13
+
+*   **[`source_country.xsd`](./source_country.xsd)**: Un esquema XML (XSD) sencillo que define un elemento raíz con el campo `PaisISOCode`. Se utiliza típicamente como estructura origen en los mapeos (message mappings) para proveer un código de país en formato ISO.
+*   **[`CountryInfoService_1.wsdl`](./CountryInfoService_1.wsdl)**: Definición del servicio web SOAP (WSDL) público `CountryInfoService`. Provee el contrato de operaciones para consultar información global de países (como la moneda, capital, idioma, etc.) a partir de un código ISO, útil para configurar integraciones y llamadas a servicios externos mediante el adaptador SOAP en CPI.
